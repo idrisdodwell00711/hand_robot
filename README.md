@@ -1,20 +1,20 @@
 Hand Robot — ROS 2 Jazzy
 
-ROS 2 framework for a 14 joint robotic hand using ROS 2 Jazzy, MoveIt 2, custom ROS interfaces, and sensor-glove teleoperation.
+ROS 2 framework for a 14 joint robotic hand.t
+ROS 2 Jazzy, MoveIt2.
 
 Requirements
-Ubuntu 24.04 LTS
-ROS 2 Jazzy
-MoveIt 2
-colcon
-C++ compiler / CMake
+Ubuntu 24.04
+ROS2 Jazzy
+MoveIt2
+
 
 Source ROS 2 before building:
 
 source /opt/ros/jazzy/setup.bash
 
 
-The robot currently has 14 controllable joints, in this order:
+There are 14 controllable joints:
 
 base_to_base_1
 base_to_base_2
@@ -35,16 +35,15 @@ The command interface is:
 
 hand_interfaces/msg/JointCommand
 
-with:
 
-float64[] positions
+float64 positions
 
-Build the workspace:
+To build the workspace use:
 
 source /opt/ros/jazzy/setup.bash
 colcon build --symlink-install
 
-Source the workspace:
+Source the workspace or open a new terminal:
 
 source install/setup.bash
 
@@ -61,7 +60,6 @@ The teleoperation node is:
 
 ros2 run hand_teleop glove_node
 
-The current glove driver and kinematics are software placeholders pending integration with the physical glove hardware.
 
 Testing
 
