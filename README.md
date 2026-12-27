@@ -41,6 +41,7 @@ float64 positions
 To build the workspace use:
 
 source /opt/ros/jazzy/setup.bash
+
 colcon build --symlink-install
 
 Source the workspace or open a new terminal:
@@ -50,6 +51,7 @@ source install/setup.bash
 For subsequent terminals:
 
 source /opt/ros/jazzy/setup.bash
+
 source ~/hand_robot/install/setup.bash
 
 The MoveIt configuration can be launched using:
